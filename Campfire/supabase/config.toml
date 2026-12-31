@@ -1,0 +1,3 @@
+[functions.generate-trip-plan]
+verify_jwt = false
+entrypoint = "./functions/generate-trip-plan/index.ts"
