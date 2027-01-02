@@ -1,6 +1,6 @@
 // Vercel Node.js function: POST /api/generate-trip-plan
-// Since 2026-12-01 Google reportedly routes gemini-2.5-flash to gemini-3.5-flash-lite.
-const MODEL = process.env.GEMINI_MODEL?.trim() || "gemini-2.5-flash";
+// gemini-2.5-flash returns 404 for new API users, so default to its replacement.
+const MODEL = process.env.GEMINI_MODEL?.trim() || "gemini-3.5-flash-lite";
 const BANNED = "Goa, Manali, Shimla, Jaipur, Rishikesh";
 
 type Obj = Record<string, unknown>;
