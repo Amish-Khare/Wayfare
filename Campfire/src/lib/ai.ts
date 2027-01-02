@@ -28,7 +28,7 @@ itinerary?: AiStop[][];
 };
 function isAiOption(value: unknown): value is AiOption {
 if (!value || typeof value !== 'object') return false;
-const item = value as Partial;
+const item = value as Partial<AiOption>;
 return typeof item.tier === 'string'
 && typeof item.city === 'string'
 && typeof item.budget === 'number'
@@ -44,7 +44,7 @@ return typeof item.tier === 'string'
 }
 function isAiStop(value: unknown): value is AiStop {
 if (!value || typeof value !== 'object') return false;
-const item = value as Partial;
+const item = value as Partial<AiStop>;
 return typeof item.time === 'string'
 && typeof item.title === 'string'
 && typeof item.description === 'string'
